@@ -116,4 +116,8 @@ SN74lvt125 is used by SD2SCSI and might be a good option. These are available fr
 | Micro-controller | STM32F401RCT6        | [LCSC](https://lcsc.com/product-detail/ST-Microelectronics_STMicroelectronics_STM32F401RCT6_STMicroelectronics-STM32F401RCT6_C74524.html) | 1   | $1.89   | $1.89     |
 | 74LVT125         | 74LVT125DB,118       | [LCSC](https://lcsc.com/product-detail/74-Series_NXP_74LVT125D_74LVT125D_C6107.html) | 4   | $0.2926 | $1.17     |
 |                  |                      |        |     |         | **$5.42** |
- 
+| Resistor Network | A09-103JP            | [LCSC] | 3   | $0.0842 | $0.2526 |
+| 40p round header | C9811 (technically using 27/40poles)  | [LCSC] | 1   | $0.2385 | $0.2385 |
+| Reset Button     | C59982               | [LCSC] | 1   | $0.0171 | $0.0171 |
+| 100nF Cap        |                      |        | 6   |         |         |
+| 4.7uF Cap        |                      |        | 1   |         |         | 
