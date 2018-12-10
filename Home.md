@@ -1,0 +1,88 @@
+Welcome to the LC-SCSI wiki! This wiki will be used to document my planning for this project.
+
+# Pin Assignment
+The following is the current planned pin mapping. 
+None of this is tested. 
+
+Morpho Pin refers to the header of the NUCLEO board. 
+
+| Signal       | SCSI Pin | DB 25 Pin | Micro Pin | Morpho Pin |
+|--------------|----------|-----------|-----------|------------|
+| DB0          | 2        | 8         | PB0       | CN7 38 (6) |
+| DB1          | 4        | 21        | PB1       | CN10 24    |
+| DB2          | 6        | 22        | PB2       | CN10 22    |
+| DB3          | 8        | 10        | PB3       | CN10 31    |
+| DB4          | 10       | 23        | PB4       | CN10 27    |
+| DB5          | 12       | 11        | PB5       | CN10 29    |
+| DB6          | 14       | 12        | PB6       | CN10 17    |
+| DB7          | 16       | 13        | PB7       | CN7 21     |
+| DBP (PARITY) | 18       | 20        | PB8?      | CN10 3     |
+| ATN          | 32       | 17        | PC5 ?     | Cn10 6     |
+| BSY          | 36       | 6         | PC1       | CN7 36     |
+| ACK          | 38       | 5         | PC7       | CN10 19    |
+| RST          | 40       | 4         | PA0       | CN7 28     |
+| MSG          | 42       | 2         | PC0       | CN7 38     |
+| SEL          | 44       | 19        | PC6       | CN10 4     |
+| C/D          | 46       | 15        | PC4       | CN10 34    |
+| REQ          | 48       | 1         | PC2       | CN8 35     |
+| I/O          | 50       | 3         | PC3       | CN8 37     |
+| SDIO_CMD     |          |           | PD2       | CN7 4      |
+| SDIO_CK      |          |           | PC12      | CN7 3      |
+| SDIO_D0      |          |           | PC8       | CN10 2     |
+| SDIO_D1      |          |           | PC9       | CN10 5     |
+| SDIO_D2      |          |           | PC10      | CN7 1      |
+| SDIO_D3      |          |           | PC11      | CN7 2      |
+
+## SCSI PHY Pin Definitions
+
+ * **DB7-0, DBP**: *SCSI Data and SCSI Data Parity* -- 48mA, open drain, active-low
+
+ * **ATN/**: *SCSI Attention* - 48mA, open drain. 
+
+   The initiator asserts this signal to indicate to the target that a message out phase is desired. 
+   The signal can be directly connected to the single-ended **SCSI ATN** line.
+
+ * **REQ/**: *SCSI Data Transfer Request* - 48 mA, open drain, active-low. 
+
+   This signal is asserted by the target requesting a data transfer. When this signal is active, 
+   the MSG/, C/D and I/O phase lines are valid. This signal can be directly connected to the 
+   single-ended SCSI REQ line.
+ 
+ * **ACK/**: *SCSI Acknowledge* - 48 mA, open drain, active-low.
+
+   This signal is asserted by the initiator in response to the REQ/ signal to acknowledge a data transfer. 
+   It can be directly connected to a single ended SCSI ACK line.
+ 
+ * **MSG/**: *SCSI Message Phase Signal* - 48 mA, open drain.
+
+   The target asserts this signal with the I/O and C/D signals to determine the information transfer phase. 
+   This signal can be directly connected to the single-ended SCSI MSG line.
+
+ * **I/O**: SCSI Input-Output Phase - 48 mA, open drain.
+
+   This signal is asserted with the MSG/ and C/D signals by the target to determine the information transfer 
+   phase. Input (asserted) and output (deasserted) transfers are always made with respect to the initiator. 
+   This signal can be directly connected to the single-ended SCSI I/O line. 
+
+ * **C/D**: SCSI Control-Data-Phase - 48 mA, open drain. 
+
+   This signal is asserted with the MSG/ and I/O signals by the target to determine the information transfer 
+   phase. This signal can be directly connected to the single-ended SCSI C/D line. 
+
+ * **BSY/**: SCSI Busy - 48 mA open drain, active-low.
+
+   This signal is asserted when the SCSI bus is busy. When a device wants to arbitrate to use the SCSI bus, 
+   it is driven active. Once the arbitration and selection phases are complete, the target drives this signal 
+   active. This signal can be connected directly to the single-ended SCSI BSY/ line.
+
+ * **RST/**: SCSI Reset - 48 mA open drain, active low. 
+
+   This signal is asserted to perform a SCSI bus reset. It can be directly connected to the single-ended 
+   SCSI RST line. 
+
+ * **SEL/**: SCSI Select - 48 mA open drain, active-low.
+
+   This signal is asserted to select or reselect another SCSI device. This signal can be directly connected 
+   to the single-ended SEL line.
+
+
