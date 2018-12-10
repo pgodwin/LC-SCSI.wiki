@@ -40,7 +40,7 @@ Morpho Pin refers to the header of the NUCLEO board.
 | SDIO_D2      | PC10      | CN7  1     |
 | SDIO_D3      | PC11      | CN7  2     |
 
-
+![Nucleo-F401RE Pinout](https://raw.githubusercontent.com/wiki/pgodwin/LC-SCSI/images/nucleo-f401re.PNG)
 
 ## SCSI PHY Pin Definitions
 
@@ -54,43 +54,43 @@ Morpho Pin refers to the header of the NUCLEO board.
  * **REQ/**: *SCSI Data Transfer Request* - 48 mA, open drain, active-low. 
 
    This signal is asserted by the target requesting a data transfer. When this signal is active, 
-   the MSG/, C/D and I/O phase lines are valid. This signal can be directly connected to the 
+   the **MSG/**, **C/D** and **I/O** phase lines are valid. This signal can be directly connected to the 
    single-ended SCSI REQ line.
  
  * **ACK/**: *SCSI Acknowledge* - 48 mA, open drain, active-low.
 
-   This signal is asserted by the initiator in response to the REQ/ signal to acknowledge a data transfer. 
-   It can be directly connected to a single ended SCSI ACK line.
+   This signal is asserted by the initiator in response to the **REQ/** signal to acknowledge a data transfer. 
+   It can be directly connected to a single ended SCSI **ACK** line.
  
  * **MSG/**: *SCSI Message Phase Signal* - 48 mA, open drain.
 
-   The target asserts this signal with the I/O and C/D signals to determine the information transfer phase. 
-   This signal can be directly connected to the single-ended SCSI MSG line.
+   The target asserts this signal with the **I/O** and **C/D** signals to determine the information transfer phase. 
+   This signal can be directly connected to the single-ended SCSI **MSG** line.
 
  * **I/O**: SCSI Input-Output Phase - 48 mA, open drain.
 
-   This signal is asserted with the MSG/ and C/D signals by the target to determine the information transfer 
-   phase. Input (asserted) and output (deasserted) transfers are always made with respect to the initiator. 
-   This signal can be directly connected to the single-ended SCSI I/O line. 
+   This signal is asserted with the **MSG/** and **C/D** signals by the target to determine the information transfer 
+   phase. Input (asserted) and output (de-asserted) transfers are always made with respect to the initiator. 
+   This signal can be directly connected to the single-ended SCSI **I/O** line. 
 
  * **C/D**: SCSI Control-Data-Phase - 48 mA, open drain. 
 
-   This signal is asserted with the MSG/ and I/O signals by the target to determine the information transfer 
-   phase. This signal can be directly connected to the single-ended SCSI C/D line. 
+   This signal is asserted with the **MSG/** and **I/O** signals by the target to determine the information transfer 
+   phase. This signal can be directly connected to the single-ended SCSI **C/D** line. 
 
  * **BSY/**: SCSI Busy - 48 mA open drain, active-low.
 
    This signal is asserted when the SCSI bus is busy. When a device wants to arbitrate to use the SCSI bus, 
    it is driven active. Once the arbitration and selection phases are complete, the target drives this signal 
-   active. This signal can be connected directly to the single-ended SCSI BSY/ line.
+   active. This signal can be connected directly to the single-ended SCSI **BSY/** line.
 
  * **RST/**: SCSI Reset - 48 mA open drain, active low. 
 
    This signal is asserted to perform a SCSI bus reset. It can be directly connected to the single-ended 
-   SCSI RST line. 
+   SCSI **RST** line. 
 
  * **SEL/**: SCSI Select - 48 mA open drain, active-low.
 
    This signal is asserted to select or re-select another SCSI device. This signal can be directly connected 
-   to the single-ended SEL line.
+   to the single-ended **SEL** line.
 
