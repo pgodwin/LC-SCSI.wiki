@@ -6,32 +6,41 @@ None of this is tested.
 
 Morpho Pin refers to the header of the NUCLEO board. 
 
+## SCSI Pins
+
 | Signal       | SCSI Pin | DB 25 Pin | Micro Pin | Morpho Pin |
 |--------------|----------|-----------|-----------|------------|
-| DB0          | 2        | 8         | PB0       | CN7 38 (6) |
+| DB0          | 2        | 8         | PB0       | CN7  38    |
 | DB1          | 4        | 21        | PB1       | CN10 24    |
 | DB2          | 6        | 22        | PB2       | CN10 22    |
 | DB3          | 8        | 10        | PB3       | CN10 31    |
 | DB4          | 10       | 23        | PB4       | CN10 27    |
 | DB5          | 12       | 11        | PB5       | CN10 29    |
 | DB6          | 14       | 12        | PB6       | CN10 17    |
-| DB7          | 16       | 13        | PB7       | CN7 21     |
-| DBP (PARITY) | 18       | 20        | PB8?      | CN10 3     |
-| ATN          | 32       | 17        | PC5 ?     | Cn10 6     |
-| BSY          | 36       | 6         | PC1       | CN7 36     |
+| DB7          | 16       | 13        | PB7       | CN7  21    |
+| DBP (PARITY) | 18       | 20        | PB8       | CN10  3    |
+| ATN          | 32       | 17        | PC5       | CN10  6    |
+| BSY          | 36       | 6         | PC1       | CN7  36    |
 | ACK          | 38       | 5         | PC7       | CN10 19    |
-| RST          | 40       | 4         | PA0       | CN7 28     |
-| MSG          | 42       | 2         | PC0       | CN7 38     |
-| SEL          | 44       | 19        | PC6       | CN10 4     |
+| RST          | 40       | 4         | PA0       | CN7  28    |
+| MSG          | 42       | 2         | PC0       | CN7  38    |
+| SEL          | 44       | 19        | PC6       | CN10  4    |
 | C/D          | 46       | 15        | PC4       | CN10 34    |
-| REQ          | 48       | 1         | PC2       | CN8 35     |
-| I/O          | 50       | 3         | PC3       | CN8 37     |
-| SDIO_CMD     |          |           | PD2       | CN7 4      |
-| SDIO_CK      |          |           | PC12      | CN7 3      |
-| SDIO_D0      |          |           | PC8       | CN10 2     |
-| SDIO_D1      |          |           | PC9       | CN10 5     |
-| SDIO_D2      |          |           | PC10      | CN7 1      |
-| SDIO_D3      |          |           | PC11      | CN7 2      |
+| REQ          | 48       | 1         | PC2       | CN8  35    |
+| I/O          | 50       | 3         | PC3       | CN8  37    |
+
+## SD Card
+
+| Signal       | Micro Pin | Morpho Pin |
+|--------------|-----------|------------|
+| SDIO_CMD     | PD2       | CN7  4     |
+| SDIO_CK      | PC12      | CN7  3     |
+| SDIO_D0      | PC8       | CN10 2     |
+| SDIO_D1      | PC9       | CN10 5     |
+| SDIO_D2      | PC10      | CN7  1     |
+| SDIO_D3      | PC11      | CN7  2     |
+
+
 
 ## SCSI PHY Pin Definitions
 
@@ -82,7 +91,6 @@ Morpho Pin refers to the header of the NUCLEO board.
 
  * **SEL/**: SCSI Select - 48 mA open drain, active-low.
 
-   This signal is asserted to select or reselect another SCSI device. This signal can be directly connected 
+   This signal is asserted to select or re-select another SCSI device. This signal can be directly connected 
    to the single-ended SEL line.
-
 
