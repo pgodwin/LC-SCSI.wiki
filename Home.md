@@ -96,3 +96,24 @@ Aiming to use 4-bit transfers for performance.
    This signal is asserted to select or re-select another SCSI device. This signal can be directly connected 
    to the single-ended **SEL** line.
 
+# Outputs
+The STM32 has a maximum sink current of 25 mA. I can't find a definitive answer for sink current, but it appears the max by design should be 48 mA. That would be for 8 device bus. As such, it may require external transceivers/bus drivers. However, I note RaSCSI will work as a single device on the Raspberry Pi, with a 16 mA sink capacity. 
+
+The SN74LS641-1 is an obvious choice, but they're expensive and not fitting with the goal of a cheap device. I think if it's on a short bus it should be okay - otherwise look at cheaper bus drivers.
+
+SN74lvt125 is used by SD2SCSI and might be a good option. These are available from [$0.31](https://lcsc.com/search?q=74lvt125) so fit with the price target
+
+| Logic State | True/False |    Voltage    | TTL equivalent |
+|:-----------:|:----------:|:-------------:|:--------------:|
+|  Assertion  |    True    |  0.0 to 0.4 V |       low      |
+|   Negation  |    False   | 2.5 to 5.25 V |      high      |
+
+# Potential BOM
+| Name             | Part #               | URL    | Qty | Price   | Total     |
+|------------------|----------------------|--------|-----|---------|-----------|
+| PCB              | TBA                  | -      | 1   | $2.00   | $2.00     |
+| DB 25 Connector  | DS1037-25MNAKT74-0CC | [LCSC](https://lcsc.com/product-detail/D-Sub-Connectors_D-SUB-25pin-Male-head90degree-Black-feet-away2-77mm-Tin-plating-With-hex-screws_C75751.html) | 1   | $0.36   | $0.36     |
+| Micro-controller | STM32F401RCT6        | [LCSC](https://lcsc.com/product-detail/ST-Microelectronics_STMicroelectronics_STM32F401RCT6_STMicroelectronics-STM32F401RCT6_C74524.html) | 1   | $1.89   | $1.89     |
+| 74LVT125         | 74LVT125DB,118       | [LCSC](https://lcsc.com/product-detail/74-Series_NXP_74LVT125D_74LVT125D_C6107.html) | 4   | $0.2926 | $1.17     |
+|                  |                      |        |     |         | **$5.42** |
+ 
