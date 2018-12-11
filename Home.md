@@ -115,9 +115,14 @@ SN74lvt125 is used by SD2SCSI and might be a good option. These are available fr
 | DB 25 Connector  | DS1037-25MNAKT74-0CC | [LCSC](https://lcsc.com/product-detail/D-Sub-Connectors_D-SUB-25pin-Male-head90degree-Black-feet-away2-77mm-Tin-plating-With-hex-screws_C75751.html) | 1   | $0.36   | $0.36     |
 | Micro-controller | STM32F401RCT6        | [LCSC](https://lcsc.com/product-detail/ST-Microelectronics_STMicroelectronics_STM32F401RCT6_STMicroelectronics-STM32F401RCT6_C74524.html) | 1   | $1.89   | $1.89     |
 | 74LVT125         | 74LVT125DB,118       | [LCSC](https://lcsc.com/product-detail/74-Series_NXP_74LVT125D_74LVT125D_C6107.html) | 4   | $0.2926 | $1.17     |
-|                  |                      |        |     |         | **$5.42** |
+| SD Card Reader   | SD-002               | [LCSC](https://lcsc.com/product-detail/Connector-Card-Sockets_SOFNG-SD-002_C116683.html)  | 1   | $0.140   | $0.1404     |
+| **Termination**  |
 | Resistor Network | A09-103JP            | [LCSC] | 3   | $0.0842 | $0.2526 |
 | 40p round header | C9811 (technically using 27/40poles)  | [LCSC] | 1   | $0.2385 | $0.2385 |
+| **Jelly beans**  |
 | Reset Button     | C59982               | [LCSC] | 1   | $0.0171 | $0.0171 |
-| 100nF Cap        |                      |        | 6   |         |         |
-| 4.7uF Cap        |                      |        | 1   |         |         | 
+| 3.3v Regulator      | KIA1117-3.3        | [LCSC] | 1   | $0.0609 | $0.0609 |
+| Micro USB Connector | C40954             | [LCSC] | 1   | $0.0822 | $0.0822 |
+| 100nf 16v Cap       | CC0402ZRY5V7BB104P | [LCSC] | 6   | $0.0015 | $0.009  |
+| 4.7uF 6.3V          | CL10A475KQ8NNNL    | [LCSC] | 1   | $0.0058 | $0.0058 |
+|                  |                      |        |     |   Total    | **$6.23** |
