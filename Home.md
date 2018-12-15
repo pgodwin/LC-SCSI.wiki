@@ -44,6 +44,8 @@ Aiming to use 4-bit transfers for performance.
 
 ![Nucleo-F401RE Pinout](https://raw.githubusercontent.com/wiki/pgodwin/LC-SCSI/images/nucleo-f401re.PNG)
 
+![STM32F401 Pin Assignments](https://raw.githubusercontent.com/wiki/pgodwin/LC-SCSI/images/stm32f401%20pin%20assignment%20v1.PNG)
+
 ## SCSI PHY Pin Definitions
 
  * **DB7-0, DBP**: *SCSI Data and SCSI Data Parity* -- 48mA, open drain, active-low
