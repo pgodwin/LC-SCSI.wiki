@@ -103,7 +103,9 @@ The STM32 has a maximum sink current of 25 mA. I can't find a definitive answer 
 
 The SN74LS641-1 is an obvious choice, but they're expensive and not fitting with the goal of a cheap device. I think if it's on a short bus it should be okay - otherwise look at cheaper bus drivers.
 
-SN74lvt125 is used by SD2SCSI and might be a good option. These are available from [$0.31](https://lcsc.com/search?q=74lvt125) so fit with the price target
+SN74lvt125 is used by SD2SCSI and might be a good option. These are available from [$0.31](https://lcsc.com/search?q=74lvt125) so fit with the price target.
+
+ON Semicon/ON 74LVT245MTCX looks to be best. [$0.37c](https://lcsc.com/product-detail/74-Series_ON-Semicon_74LVT245MTCX_ON-Semicon-ON-74LVT245MTCX_C184166.html)
 
 | Logic State | True/False |    Voltage    | TTL equivalent |
 |:-----------:|:----------:|:-------------:|:--------------:|
